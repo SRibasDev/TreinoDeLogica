@@ -1,4 +1,4 @@
-# 🧠 Exercício: Verificador de Data
+# 🧠 Exercício: Verificador de treinoDeLogica.verificador_de_data.Data
 
 ## 📋 Descrição
 Este programa faz uma verificação para ver se o dia, mês e ano digitados

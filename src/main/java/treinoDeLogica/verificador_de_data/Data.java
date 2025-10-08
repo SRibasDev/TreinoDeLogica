@@ -1,3 +1,5 @@
+package treinoDeLogica.verificador_de_data;
+
 import java.util.Scanner;
 
 public class Data {
@@ -18,24 +20,22 @@ public class Data {
         if ((ano % 4 == 0 && ano % 100 != 0) || (ano % 400 == 0)) {
             diasDoMes[2] = 29; // fevereiro tem 29 dias
             testeAno = true;
-        }
-
-        // Ajuste de data se ultrapassar o número de dias do mês
-        if (dia > diasDoMes[mes]) {
-            dia = 1;
-            mes++;
-            if (mes > 12) {
-                mes = 1;
-                ano++;
+            if (dia > diasDoMes[mes]) {
+                dia = 1;
+                mes++;
+                if (mes > 12) {
+                    mes = 1;
+                    ano++;
+                }
             }
-        }
 
-        System.out.printf("%d/%d/%d", dia, mes, ano);
+            System.out.printf("%d/%d/%d", dia, mes, ano);
 
-        if (testeAno) {
-            System.out.println(" --> Ano é bissexto");
-        } else {
-            System.out.println(" --> Ano não é bissexto");
+            if (testeAno) {
+                System.out.println(" --> Ano é bissexto");
+            } else {
+                System.out.println(" --> Ano não é bissexto");
+            }
         }
     }
 }
